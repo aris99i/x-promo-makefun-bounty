@@ -1,0 +1,12 @@
+yo bro siapin
+
+Konteks: ar (aris99i / @binan01x di X) minta disiapin entri buat bounty
+make.fun "post-x-promote-make-your-own-bounty-01" — bounty X post $250,
+50 tempat, deadline 27 Nov 01:35 WIB. Entrinya satu postingan X yang
+meng-quote postingan make.fun (https://x.com/makefunai/status/2124915864336236646),
+dengan foto sendiri, teks bawa "Make your own bounty on @makefunai:
+https://make.fun/sponsor/new" dan play code makefun-pigeon-apple-bread.
+ar posting sendiri dari HP-nya. Repo ini cuma bawa POST.json (alamat
+postingannya — masih PLACEHOLDER sampai ar posting dan parent update
+dengan URL asli), main.ts yang meng-copy POST.json ke /output/POST.json,
+README, LICENSE, dan owner file.
